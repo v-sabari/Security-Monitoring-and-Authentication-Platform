@@ -1,4 +1,4 @@
-# ✅ Day 86-87 — Dockerfile for Spring Boot backend (day4)
+# ✅ Day 86-87 — Dockerfile for Spring Boot backend (securityplatform)
 # Render does not natively support Java, so it needs a Docker image instead.
 # This uses a two-stage build: Stage 1 compiles the jar with Maven,
 # Stage 2 copies just the finished jar into a lightweight runtime image
