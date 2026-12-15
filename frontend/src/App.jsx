@@ -1,27 +1,27 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import "./App.css";
-import Login from "./Login";
-import Register from "./Register";
-import Dashboard from "./Dashboard";
-import ProtectedRoute from "./ProtectedRoute";
-import ForgotPassword from "./ForgotPassword";
-import ResetPassword from "./ResetPassword";
-import AuditLogs from "./AuditLogs";
-import Analytics from "./Analytics";
-import Profile from "./Profile";
-import Users from "./Users";
-import SecurityDashboard from "./SecurityDashboard";
-import MyActivity from "./MyActivity";
-import ActiveSessions from "./ActiveSessions";
-import SecurityAudit from "./SecurityAudit";
-import RiskAssessment from "./RiskAssessment";
-import SecurityAlerts from "./SecurityAlerts";
-import AdminAlerts from "./AdminAlerts";
-import CriticalAlerts from "./CriticalAlerts";
-import AlertHistory from "./AlertHistory";
+import "./styles/App.css";
+import Login from "./pages/auth/Login";
+import Register from "./pages/auth/Register";
+import Dashboard from "./pages/dashboard/Dashboard";
+import ProtectedRoute from "./components/ProtectedRoute";
+import ForgotPassword from "./pages/auth/ForgotPassword";
+import ResetPassword from "./pages/auth/ResetPassword";
+import AuditLogs from "./pages/activity/AuditLogs";
+import Analytics from "./pages/dashboard/Analytics";
+import Profile from "./pages/users/Profile";
+import Users from "./pages/users/Users";
+import SecurityDashboard from "./pages/dashboard/SecurityDashboard";
+import MyActivity from "./pages/activity/MyActivity";
+import ActiveSessions from "./pages/activity/ActiveSessions";
+import SecurityAudit from "./pages/security/SecurityAudit";
+import RiskAssessment from "./pages/security/RiskAssessment";
+import SecurityAlerts from "./pages/alerts/SecurityAlerts";
+import AdminAlerts from "./pages/alerts/AdminAlerts";
+import CriticalAlerts from "./pages/alerts/CriticalAlerts";
+import AlertHistory from "./pages/alerts/AlertHistory";
 // Import 2FA setup component
-import TwoFactorSetup from "./TwoFactorSetup";
-import LoginHistory from "./LoginHistory";
+import TwoFactorSetup from "./pages/auth/TwoFactorSetup";
+import LoginHistory from "./pages/activity/LoginHistory";
 
 function App() {
   return (
